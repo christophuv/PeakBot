@@ -1,3 +1,5 @@
+
+
 # PeakBot
 
 PeakBot is a python package for peak-picking in LC-HRMS profile mode data.
@@ -12,7 +14,7 @@ As a large number of training instances is required to train the CNN model and t
 The CNN model is implemented in the TensorFlow package (https://www.tensorflow.org/). It consists of several convolutional and pooling-layers and outputs a peak-type, -center, and -bounding-box. Examples of the detection can be exported to images for user-verification. Furthermore, the detected chromatographic peaks can also be exported as featureML files and tab-separated-values files. The featureML files are espeically helpful if the user wants to illustrate the detected features in for example TOPPView from the OpenMS toolbox (https://pubmed.ncbi.nlm.nih.gov/19425593/). 
 
 
-## Install PeakBox
+## Install PeakBot
 PeakBot is a pyhton package and can thus be run on different operating system. However, the recommended method for installation is to run it in a virtual environment with Anaconda as all CUDA dependencies can automatically be installed there. 
 
 ### GPU support
@@ -116,5 +118,4 @@ Note: If an exportBatchSize of 2048 requires some 4GB of GPU-memory. If you have
 
 
 ## Examples
-Examples to train a new PeakBot-CNN model and to subsequently use if for the detection of new chromatographic peaks in other LC-HRMS chromatograms are available at https://github.com/christophuv/PeakBot_Example. 
-
+Examples to train a new PeakBot-CNN model and to subsequently use if for the detection of new chromatographic peaks in other LC-HRMS chromatograms are available at https://github.com/christophuv/PeakBot_Example.
